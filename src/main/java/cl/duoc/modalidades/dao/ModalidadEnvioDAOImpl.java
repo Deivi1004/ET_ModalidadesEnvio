@@ -33,7 +33,7 @@ public class ModalidadEnvioDAOImpl implements ModalidadEnvioDAO {
             if (e.getErrorCode() == ERROR_CLAVE_DUPLICADA) {
                 throw new PersistenciaException("El código " + modalidad.getCodigo() + " ya está registrado.");
             }
-            throw new PersistenciaException("Ocurrió un problema al guardar la modalidad.");
+            throw new PersistenciaException("Error SQL (" + e.getErrorCode() + "): " + e.getMessage());
         }
     }
 
