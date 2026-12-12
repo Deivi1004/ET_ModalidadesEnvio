@@ -1,3 +1,4 @@
+//Valida reglas de negocio capa intermedia entre controlador y dao.
 package cl.duoc.modalidades.repository;
 
 import cl.duoc.modalidades.dao.ModalidadEnvioDAO;

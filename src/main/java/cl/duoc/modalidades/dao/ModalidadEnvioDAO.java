@@ -1,3 +1,4 @@
+//Interfaz declara metodos abstractos para la persistencia de los datos.
 package cl.duoc.modalidades.dao;
 import cl.duoc.modalidades.model.ModalidadEnvio;
 import java.util.List;

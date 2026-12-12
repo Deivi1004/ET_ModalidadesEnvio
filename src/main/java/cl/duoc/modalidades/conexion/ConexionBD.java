@@ -1,3 +1,4 @@
+//Este package contiene todos los parámetros para acceder a Oracle.
 package cl.duoc.modalidades.conexion;
 
 import java.sql.Connection;

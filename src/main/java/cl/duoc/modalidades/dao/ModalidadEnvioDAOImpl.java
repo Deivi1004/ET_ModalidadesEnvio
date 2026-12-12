@@ -1,3 +1,4 @@
+// Clase que Implementa Enviodao para realizar sentencias sql sobre la tabla y transformar filas en objetos (estandar, expres).
 package cl.duoc.modalidades.dao;
 
 import cl.duoc.modalidades.conexion.ConexionBD;

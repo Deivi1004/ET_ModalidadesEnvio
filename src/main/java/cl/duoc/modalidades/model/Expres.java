@@ -1,3 +1,4 @@
+//Esta subclase hereda de ModalidadEnvio, agrega atributos propios e implementa interfaz calculable.
 package cl.duoc.modalidades.model;
 
 import java.math.BigDecimal;
@@ -36,3 +37,4 @@ public class Expres extends ModalidadEnvio {
         return tarifaBase.multiply(new BigDecimal("1.40"));
     }
 }
+

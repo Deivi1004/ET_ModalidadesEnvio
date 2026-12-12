@@ -1,3 +1,4 @@
+//Superclase abstracta encapsula atributos comunes y establece validaciones.
 package cl.duoc.modalidades.model;
 
 import java.math.BigDecimal;

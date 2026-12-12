@@ -1,3 +1,4 @@
+//Esta subclase hereda de ModalidadEnvio, agrega atributos propios e implementa interfaz calculable.
 package cl.duoc.modalidades.model;
 
 import java.math.BigDecimal;

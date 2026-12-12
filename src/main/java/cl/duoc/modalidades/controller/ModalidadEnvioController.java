@@ -1,3 +1,4 @@
+//Controlador que captura los eventos (botones/ componentes de la tabla y componentes visuales)
 package cl.duoc.modalidades.controller;
 
 import cl.duoc.modalidades.dao.PersistenciaException;
